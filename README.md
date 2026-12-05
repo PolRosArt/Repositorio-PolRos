@@ -1,6 +1,4 @@
 # Repositorio-PolRos
 
 polros@gmail.com
-aloha mundo
-
-sudhfgsdiufsadfsdaf
+Estoy de portotipo
